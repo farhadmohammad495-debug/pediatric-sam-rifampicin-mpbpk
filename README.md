@@ -1,5 +1,3 @@
-```
-
 ## Model Summary
 
 - Compartments (9): Gut lumen, gut tissue, spleen, liver (dual hepatic artery and portal vein perfusion), kidneys, lungs, lumped remaining tissues, arterial blood, and venous blood.
