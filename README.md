@@ -1,6 +1,8 @@
 
 Compartments (9):Gut lumen, gut tissue, spleen, liver (dual hepatic artery and portal vein perfusion), kidneys, lungs, lumped remaining tissues, arterial blood, and venous blood.
+
 Adult verification (70 kg, 600 mg single oral dose): Venous plasma `Cmax` = 8.20 mg/L, `Tmax` = 1.7 h, `AUC0-24` = 49.55 mg·h/L; lung tissue `AUC0-24` = 74.33 mg·h/L; mass conservation verified at 540.0 mg (600 mg × `Fa` 0.90).
+
 Pediatric virtual trial: 500 healthy and 500 SAM virtual children (ages 1–10 years) simulated across 15, 20, and 25 mg/kg regimens with log-normal inter-individual variability on `CLint` (30% CV), `ka` (30% CV), and `fup` (15% CV).
 
 Summary of Simulation Results
