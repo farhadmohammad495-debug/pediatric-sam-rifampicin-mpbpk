@@ -36,14 +36,14 @@
 
 ## Reproduction
 
-Run the scripts in sequence from the repository root:
+Run the Scripts in sequence from the repository root:
 
 ```r
-source("scripts/stage2b_adult_calibration.R")
-source("scripts/stage3_pediatric_malnutrition.R")
-source("scripts/stage4_virtual_trial.R")
-source("scripts/stage4b_sensitivity_analysis.R")
-source("scripts/stage5_export_figures.R")
+source("Scripts/stage2b_adult_calibration.R")
+source("Scripts/stage3_pediatric_malnutrition.R")
+source("Scripts/stage4_virtual_trial.R")
+source("Scripts/stage4b_sensitivity_analysis.R")
+source("Scripts/stage5_export_figures.R")
 ```
 
 ## Author
